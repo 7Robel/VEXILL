@@ -1,0 +1,6 @@
+{
+  "name": "Vexill",
+  "description": "Vexill: A modern flag-guessing game. Test your knowledge of national flags, learn fascinating geography details, level up, and unlock achievements!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
